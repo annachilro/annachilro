@@ -1,6 +1,6 @@
-### Hi, I'm Sofia
+### Hi, I'm Sofia 👋🏻
 
-Chemistry background transitioning into cybersecurity, with an interest in research.
+I started my academic journey in chemistry, but my curiosity led me to explore the world of cybersecurity. I’m now embracing this new path, learning along the way and looking forward to new challenges and opportunities!
 
 #### Current
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
